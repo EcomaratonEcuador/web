@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - ECO CHALLENGER ECUADOR 2027</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --espoch-red: #C62828;
+            --espoch-dark-red: #8E0000;
+            --espoch-green: #2E7D32;
+            --espoch-dark-green: #1B5E20;
+            --espoch-gold: #E0A800;
+            --dark-slate: #14171A;
+            --slate-medium: #1E2329;
+            --bg-light: #F2F4F7;
+            --text-dark: #212529;
+            --text-muted: #5A626A;
+            --white: #FFFFFF;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border-top: 3px solid var(--espoch-red);
+        }
+
+        .navbar {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 25px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-sello {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-container:hover .logo-sello {
+            transform: scale(1.04);
+        }
+
+        .logo-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 900;
+            color: var(--dark-slate);
+            letter-spacing: 0.4px;
+            line-height: 1.15;
+        }
+
+        .logo-text span {
+            font-size: 0.74rem;
+            color: var(--espoch-green);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            font-family: 'Montserrat', sans-serif;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+            position: relative;
+            padding: 6px 0;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--espoch-red);
+            transition: width 0.3s;
+        }
+
+        nav ul li a:hover::after, nav ul li a.active::after {
+            width: 100%;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: var(--espoch-red);
+        }
+
+        /* Hero Section sobria y contrastada */
+        .hero {
+            position: relative;
+            background: linear-gradient(105deg, rgba(16, 20, 24, 0.88) 0%, rgba(20, 24, 29, 0.74) 55%, rgba(20, 24, 29, 0.65) 100%),
+                        url('img/FONDO.png') center/cover no-repeat;
+            color: var(--white);
+            padding: 105px 25px 145px;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .edition-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(255, 255, 255, 0.10);
+            color: #E2E8F0;
+            padding: 6px 15px;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border-left: 3px solid var(--espoch-red);
+            backdrop-filter: blur(6px);
+        }
+
+        .hero h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.85rem;
+            font-weight: 800;
+            line-height: 1.18;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: var(--white);
+            letter-spacing: -0.3px;
+        }
+
+        .hero h2 span {
+            color: #F1F5F9;
+        }
+
+        .hero-subtitle {
+            font-size: 1.06rem;
+            color: #CBD5E1;
+            margin-bottom: 32px;
+            max-width: 630px;
+            font-weight: 400;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background-color: var(--espoch-red);
+            color: var(--white);
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--espoch-dark-red);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 1.5px solid rgba(255, 255, 255, 0.55);
+            padding: 13px 26px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            border-color: var(--white);
+            color: var(--dark-slate);
+            transform: translateY(-2px);
+        }
+
+        /* Tarjeta Flotante de Datos Clave en el Hero */
+        .hero-card {
+            background: rgba(18, 22, 27, 0.78);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-top: 3px solid var(--espoch-red);
+            border-radius: 10px;
+            padding: 30px;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .hero-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: 20px;
+            letter-spacing: 0.8px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .hero-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .hero-detail i {
+            color: #94A3B8;
+            font-size: 1.1rem;
+            margin-top: 4px;
+            width: 18px;
+            text-align: center;
+        }
+
+        .hero-detail strong {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            color: #94A3B8;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-detail span {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: #F8FAFC;
+        }
+
+        /* Barra de Pilares Dinámicos */
+        .stats-bar {
+            max-width: 1200px;
+            margin: -65px auto 45px;
+            padding: 0 25px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-item {
+            position: relative;
+            background: var(--white);
+            padding: 30px 22px 26px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+            border: 1px solid rgba(0,0,0,0.05);
+            overflow: hidden;
+            cursor: default;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .stat-number {
+            position: absolute;
+            top: 8px;
+            right: 14px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2.1rem;
+            color: rgba(20, 23, 26, 0.04);
+            line-height: 1;
+            user-select: none;
+        }
+
+        .stat-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--espoch-red);
+            transition: width 0.35s ease, left 0.35s ease;
+        }
+
+        .stat-item.green-stat::after {
+            background: var(--espoch-green);
+        }
+
+        .stat-icon-box {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 15px;
+            border-radius: 14px;
+            background: rgba(198, 40, 40, 0.08);
+            color: var(--espoch-red);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            transition: all 0.35s ease;
+        }
+
+        .stat-item.green-stat .stat-icon-box {
+            background: rgba(46, 125, 50, 0.08);
+            color: var(--espoch-green);
+        }
+
+        .stat-item h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 5px;
+        }
+
+        .stat-item p {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 36px rgba(0, 0, 0, 0.10);
+        }
+
+        .stat-item:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+        .stat-item:hover .stat-icon-box {
+            background-color: var(--espoch-red);
+            color: var(--white);
+        }
+
+        .stat-item.green-stat:hover .stat-icon-box {
+            background-color: var(--espoch-green);
+            color: var(--white);
+        }
+
+        /* Sección de Cuenta Regresiva (Solo Días) */
+        .countdown-wrapper {
+            max-width: 1200px;
+            margin: 0 auto 45px;
+            padding: 0 25px;
+        }
+
+        .countdown-banner {
+            background: var(--white);
+            border-radius: 14px;
+            padding: 32px 40px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+            border-left: 5px solid var(--espoch-red);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-info {
+            max-width: 620px;
+        }
+
+        .countdown-info .section-label {
+            margin-bottom: 6px;
+        }
+
+        .countdown-info h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 6px;
+        }
+
+        .countdown-info p {
+            font-size: 0.94rem;
+            color: var(--text-muted);
+        }
+
+        .countdown-single-day {
+            background: var(--dark-slate);
+            color: var(--white);
+            min-width: 195px;
+            padding: 20px 30px;
+            border-radius: 12px;
+            text-align: center;
+            border-bottom: 4px solid var(--espoch-red);
+            box-shadow: 0 8px 20px rgba(20, 23, 26, 0.14);
+        }
+
+        .countdown-single-day span.number {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.65rem;
+            font-weight: 900;
+            line-height: 1.05;
+            letter-spacing: 1px;
+            color: var(--white);
+        }
+
+        .countdown-single-day span.label {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            margin-top: 6px;
+            color: #CBD5E1;
+        }
+
+        /* Sección de Video en Bucle Infinito (Compacta) */
+        .video-showcase-wrapper {
+            max-width: 920px;
+            margin: 0 auto 45px;
+            padding: 0 25px;
+        }
+
+        .video-showcase-card {
+            background: var(--white);
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+            border-top: 4px solid var(--espoch-green);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            max-height: 360px;
+            align-items: stretch;
+        }
+
+        .video-media-box {
+            position: relative;
+            background-color: var(--dark-slate);
+            height: 360px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .video-media-box video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            pointer-events: none;
+        }
+
+        .video-live-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(16, 20, 24, 0.78);
+            backdrop-filter: blur(6px);
+            color: #F8FAFC;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            padding: 5px 11px;
+            border-radius: 5px;
+            border-left: 3px solid var(--espoch-green);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .pulse-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #4CAF50;
+            animation: pulseLoop 1.8s infinite;
+        }
+
+        @keyframes pulseLoop {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.3); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .video-caption-box {
+            padding: 28px 34px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: var(--white);
+        }
+
+        .video-caption-box h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 10px;
+            line-height: 1.25;
+        }
+
+        .video-caption-box p {
+            color: #444;
+            font-size: 0.92rem;
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        .video-specs-list {
+            list-style: none;
+            border-top: 1px solid var(--border-color);
+            padding-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .video-specs-list li {
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .video-specs-list li i {
+            color: var(--espoch-green);
+            width: 16px;
+            text-align: center;
+        }
+
+        /* Contenedor y Tarjetas de Contenido */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto 60px;
+            padding: 0 25px;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 45px;
+        }
+
+        .card-section {
+            position: relative;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-top: 4px solid var(--espoch-red);
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .card-section.green-accent {
+            border-top-color: var(--espoch-green);
+        }
+
+        .card-watermark {
+            position: absolute;
+            right: -15px;
+            bottom: -20px;
+            font-size: 8rem;
+            color: rgba(20, 23, 26, 0.03);
+            pointer-events: none;
+        }
+
+        .card-section:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 36px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--espoch-red);
+            margin-bottom: 10px;
+        }
+
+        .card-section.green-accent .section-label,
+        .video-caption-box .section-label {
+            color: var(--espoch-green);
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: currentColor;
+        }
+
+        .card-section h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 18px;
+            line-height: 1.25;
+        }
+
+        .card-section p {
+            color: #444;
+            font-size: 0.97rem;
+            margin-bottom: 16px;
+            text-align: justify;
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-card-red {
+            position: relative;
+            z-index: 1;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--espoch-red);
+            color: var(--white);
+            padding: 13px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+            align-self: flex-start;
+        }
+
+        .btn-card-red:hover {
+            background-color: var(--espoch-dark-red);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            position: relative;
+            z-index: 1;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--espoch-green);
+            color: var(--white);
+            padding: 13px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: all 0.3s ease;
+            margin-top: 15px;
+            align-self: flex-start;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--espoch-dark-green);
+            transform: translateY(-2px);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Sección de Contacto */
+        .contact-section {
+            background: var(--white);
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+        }
+
+        .contact-info {
+            padding: 42px;
+        }
+
+        .contact-info h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 12px;
+        }
+
+        .contact-grid-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-top: 24px;
+        }
+
+        .coordinator-card {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-top: 3px solid var(--espoch-red);
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .coordinator-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .coordinator-card h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 4px;
+        }
+
+        .coordinator-role {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            letter-spacing: 0.4px;
+        }
+
+        .coordinator-detail {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+            word-break: break-word;
+        }
+
+        .coordinator-detail i {
+            color: var(--espoch-red);
+            width: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .coordinator-detail a {
+            color: var(--espoch-red);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .coordinator-detail a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-requirements {
+            background: var(--dark-slate);
+            color: var(--white);
+            padding: 42px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-left: 4px solid var(--espoch-red);
+        }
+
+        .contact-requirements h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15rem;
+            color: var(--white);
+            margin-bottom: 14px;
+            text-transform: uppercase;
+        }
+
+        .contact-requirements ul {
+            list-style: none;
+        }
+
+        .contact-requirements ul li {
+            margin-bottom: 12px;
+            padding-left: 24px;
+            position: relative;
+            font-size: 0.94rem;
+            color: #CBD5E1;
+        }
+
+        .contact-requirements ul li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--espoch-green);
+            position: absolute;
+            left: 0;
+        }
+
+        /* =========================================================
+           CHATBOX INTERACTIVO (ECO CHALLENGER BOT)
+           ========================================================= */
+        .chatbox-launcher {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 2000;
+            background: linear-gradient(135deg, var(--espoch-red) 0%, var(--espoch-dark-red) 100%);
+            color: var(--white);
+            border: none;
+            border-radius: 50px;
+            padding: 14px 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.86rem;
+            cursor: pointer;
+            box-shadow: 0 10px 28px rgba(198, 40, 40, 0.38);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .chatbox-launcher:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 32px rgba(198, 40, 40, 0.48);
+        }
+
+        .chatbox-launcher .status-indicator {
+            width: 9px;
+            height: 9px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            box-shadow: 0 0 0 2px rgba(255,255,255,0.4);
+        }
+
+        .chatbox-panel {
+            position: fixed;
+            bottom: 86px;
+            right: 24px;
+            width: 390px;
+            max-width: calc(100vw - 32px);
+            height: 500px;
+            max-height: calc(100vh - 115px);
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 2001;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(18px) scale(0.97);
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+
+        .chatbox-panel.open {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0) scale(1);
+        }
+
+        .chatbox-header {
+            background: var(--dark-slate);
+            color: var(--white);
+            padding: 16px 18px;
+            border-bottom: 3px solid var(--espoch-red);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chatbox-header-info {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+        }
+
+        .chatbox-avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--espoch-green);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .chatbox-header h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.94rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .chatbox-header span {
+            font-size: 0.73rem;
+            color: #94A3B8;
+            display: block;
+        }
+
+        .chatbox-close {
+            background: rgba(255,255,255,0.08);
+            border: none;
+            color: #CBD5E1;
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .chatbox-close:hover {
+            background: var(--espoch-red);
+            color: var(--white);
+        }
+
+        .chatbox-messages {
+            flex: 1;
+            padding: 16px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: #F4F6F9;
+        }
+
+        .chat-msg {
+            max-width: 86%;
+            padding: 11px 14px;
+            border-radius: 12px;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            word-wrap: break-word;
+        }
+
+        .chat-msg.bot {
+            align-self: flex-start;
+            background: var(--white);
+            color: var(--text-dark);
+            border: 1px solid var(--border-color);
+            border-bottom-left-radius: 3px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .chat-msg.user {
+            align-self: flex-end;
+            background: var(--espoch-red);
+            color: var(--white);
+            border-bottom-right-radius: 3px;
+        }
+
+        .chat-contact-box {
+            margin-top: 8px;
+            padding: 9px 11px;
+            background: #FFF8F8;
+            border-left: 3px solid var(--espoch-red);
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        .chat-contact-box a {
+            color: var(--espoch-red);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .chatbox-suggestions {
+            padding: 8px 12px;
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: thin;
+        }
+
+        .suggestion-chip {
+            white-space: nowrap;
+            background: #F1F5F9;
+            border: 1px solid #CBD5E1;
+            color: var(--dark-slate);
+            border-radius: 20px;
+            padding: 5px 11px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .suggestion-chip:hover {
+            background: var(--espoch-green);
+            border-color: var(--espoch-green);
+            color: var(--white);
+        }
+
+        .chatbox-input-area {
+            display: flex;
+            padding: 10px 12px;
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            gap: 8px;
+        }
+
+        .chatbox-input-area input {
+            flex: 1;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 9px 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 0.86rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .chatbox-input-area input:focus {
+            border-color: var(--espoch-red);
+        }
+
+        .chatbox-input-area button {
+            background: var(--espoch-red);
+            color: var(--white);
+            border: none;
+            border-radius: 8px;
+            width: 40px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .chatbox-input-area button:hover {
+            background: var(--espoch-dark-red);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-slate);
+            color: var(--white);
+            padding: 38px 25px;
+            border-top: 3px solid var(--espoch-green);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-content p {
+            font-size: 0.9rem;
+            color: #94A3B8;
+        }
+
+        .footer-badge {
+            background-color: rgba(255,255,255,0.07);
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: #E2E8F0;
+            font-weight: 600;
+            border-left: 3px solid var(--espoch-red);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-container, .main-grid, .contact-section, .video-showcase-card {
+                grid-template-columns: 1fr;
+            }
+            .video-showcase-card {
+                max-height: none;
+            }
+            .video-media-box {
+                height: 280px;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero h2 {
+                font-size: 2.25rem;
+            }
+            .countdown-banner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .countdown-single-day {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .stats-grid, .contact-grid-cards {
+                grid-template-columns: 1fr;
+            }
+            .video-caption-box {
+                padding: 24px 20px;
+            }
+            .chatbox-panel {
+                right: 16px;
+                bottom: 80px;
+            }
+            .chatbox-launcher {
+                right: 16px;
+                bottom: 18px;
+                padding: 12px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Barra de Navegación -->
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="img/Logo.png" alt="Sello ESPOCH" class="logo-sello">
+                <div class="logo-text">
+                    <h1>ECO CHALLENGER ECUADOR 2027</h1>
+                    <span>Desafío Interuniversitario de Eficiencia Vehicular</span>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="Página_principal.html" class="active">Inicio</a></li>
+                    <li><a href="Reglamento.html">Reglamento</a></li>
+                    <li><a href="Saber_más.html">Trayectoria</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero Principal -->
+    <section class="hero">
+        <div class="hero-container">
+            <div>
+                <div class="edition-tag">
+                    <i class="fa-solid fa-flag-checkered"></i> Primera Edición Nacional • Ecuador 2027
+                </div>
+                <h2>ECO CHALLENGER <span>ECUADOR 2027</span></h2>
+                <p class="hero-subtitle">
+                    El primer desafío interuniversitario de diseño mecánico, optimización termodinámica y rendimiento energético a gasolina del país, coordinado por la ESPOCH.
+                </p>
+                <div class="hero-buttons">
+                    <a href="Reglamento.html" class="btn-primary"><i class="fa-solid fa-book"></i> Consultar Reglamento</a>
+                    <a href="#contacto" class="btn-outline"><i class="fa-solid fa-envelope"></i> Expresión de Interés</a>
+                </div>
+            </div>
+
+            <!-- Tarjeta de Ficha Técnica del Evento -->
+            <div class="hero-card">
+                <h3>Ficha del Evento</h3>
+                <div class="hero-detail">
+                    <i class="fa-solid fa-trophy"></i>
+                    <div>
+                        <strong>Edición</strong>
+                        <span>1.ª Edición Inaugural</span>
+                    </div>
+                </div>
+                <div class="hero-detail">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <div>
+                        <strong>Fecha Estimada</strong>
+                        <span>Diciembre de 2027</span>
+                    </div>
+                </div>
+                <div class="hero-detail">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>Sede Oficial</strong>
+                        <span>Campus ESPOCH, Riobamba - Ecuador</span>
+                    </div>
+                </div>
+                <div class="hero-detail" style="margin-bottom: 0;">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <div>
+                        <strong>Coordinación</strong>
+                        <span>Paúl Montúfar • Javier Solís</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Pilares Destacados -->
+    <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <span class="stat-number">01</span>
+                <div class="stat-icon-box">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <h4>1.ª Edición</h4>
+                <p>Desafío inaugural en Ecuador</p>
+            </div>
+            <div class="stat-item green-stat reveal" style="transition-delay: 0.1s;">
+                <span class="stat-number">02</span>
+                <div class="stat-icon-box">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+                <h4>Innovación</h4>
+                <p>Diseño y aerodinámica</p>
+            </div>
+            <div class="stat-item reveal" style="transition-delay: 0.2s;">
+                <span class="stat-number">03</span>
+                <div class="stat-icon-box">
+                    <i class="fa-solid fa-gas-pump"></i>
+                </div>
+                <h4>Eficiencia</h4>
+                <p>Propulsión a gasolina optimizada</p>
+            </div>
+            <div class="stat-item green-stat reveal" style="transition-delay: 0.3s;">
+                <span class="stat-number">04</span>
+                <div class="stat-icon-box">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h4>Reto Nacional</h4>
+                <p>Universidades y Tecnológicos</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección de Cuenta Regresiva (Solo Días) -->
+    <section class="countdown-wrapper reveal">
+        <div class="countdown-banner">
+            <div class="countdown-info">
+                <span class="section-label"><i class="fa-regular fa-clock"></i> Cronograma Oficial</span>
+                <h3>Cuenta Regresiva hacia la Competencia</h3>
+                <p>Días restantes estimados para el inicio de ECO CHALLENGER ECUADOR 2027 (Diciembre 2027).</p>
+            </div>
+            <div class="countdown-single-day">
+                <span class="number" id="cd-days">000</span>
+                <span class="label">Días Restantes</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Visual de Video en Bucle Infinito (Compacta) -->
+    <section class="video-showcase-wrapper reveal">
+        <div class="video-showcase-card">
+            <div class="video-media-box">
+                <video autoplay loop muted playsinline poster="img/FONDO.png">
+                    <source src="vid/Video_Página.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video HTML5.
+                </video>
+                <div class="video-live-badge">
+                    <span class="pulse-dot"></span> Prototipo &bull; Hecho por estudiantes
+                </div>
+            </div>
+            <div class="video-caption-box">
+                <span class="section-label">Ingeniería en Acción</span>
+                <h3>Desafío de Rendimiento en Pista</h3>
+                <p>Cada kilómetro recorrido pone a prueba la aerodinámica, la reducción de masa y la gestión electrónica de inyección para alcanzar la máxima eficiencia energética en km/L.</p>
+                <ul class="video-specs-list">
+                    <li><i class="fa-solid fa-gauge"></i> Recorrido oficial mínimo de 10 km</li>
+                    <li><i class="fa-solid fa-scale-balanced"></i> Medición gravimétrica de alta precisión</li>
+                    <li><i class="fa-solid fa-shield-halved"></i> Inspección técnica y seguridad integral</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenedor Principal -->
+    <div class="container">
+        
+        <!-- Bloques de Bienvenida y Trayectoria en Grid -->
+        <div class="main-grid">
+            <section id="inicio" class="card-section reveal">
+                <i class="fa-solid fa-flag-checkered card-watermark"></i>
+                <div>
+                    <span class="section-label">Convocatoria Nacional</span>
+                    <h3>Bienvenida a la Primera Edición</h3>
+                    <p><strong>ECO CHALLENGER ECUADOR 2027</strong> inaugura su primera edición e invita a las instituciones de educación superior y tecnológicas del país a formar parte de este importante reto de diseño mecánico y eficiencia energética vehicular.</p>
+                    <p>Este encuentro académico y técnico busca impulsar el desarrollo de prototipos altamente eficientes propulsados a gasolina, integrando simulación, aerodinámica y optimización de trenes motrices.</p>
+                </div>
+                <a href="Reglamento.html" class="btn-card-red"><i class="fa-solid fa-book"></i> Consultar Bases y Reglamento Técnico</a>
+            </section>
+
+            <section id="saber-mas" class="card-section green-accent reveal" style="transition-delay: 0.15s;">
+                <i class="fa-solid fa-gauge-high card-watermark"></i>
+                <div>
+                    <span class="section-label">Respaldo Organizativo</span>
+                    <h3>Experiencia en Competición y Deporte Motor</h3>
+                    <p>El equipo coordinador de la ESPOCH cuenta con una sólida y comprobada trayectoria en la conceptualización, organización y ejecución de eventos de alto desempeño en el ámbito del deporte motor y la competición universitaria.</p>
+                    <p>Descubre cómo nuestra experiencia en campeonatos interuniversitarios de go-karts, rallys y trepadas de montaña respalda esta primera edición enfocada en la eficiencia vehicular.</p>
+                </div>
+                <a href="Saber_más.html" class="btn-secondary"><i class="fa-solid fa-arrow-right"></i> Explorar Trayectoria y Antecedentes</a>
+            </section>
+        </div>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="contact-section reveal">
+            <div class="contact-info">
+                <span class="section-label">Participación e Información</span>
+                <h3>Contacto y Expresión de Interés</h3>
+                <p>Las instituciones interesadas en participar en esta primera edición o enviar observaciones técnicas pueden comunicarse directamente con el equipo coordinador del evento:</p>
+                
+                <div class="contact-grid-cards">
+                    <!-- Contacto 1 -->
+                    <div class="coordinator-card">
+                        <h4>Paúl Montúfar</h4>
+                        <span class="coordinator-role">Coordinador General</span>
+                        <div class="coordinator-detail">
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:paul.montufar@espoch.edu.ec">paul.montufar@espoch.edu.ec</a>
+                        </div>
+                        <div class="coordinator-detail" style="margin-bottom: 0;">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>0985540377</span>
+                        </div>
+                    </div>
+
+                    <!-- Contacto 2 -->
+                    <div class="coordinator-card">
+                        <h4>Javier Solís</h4>
+                        <span class="coordinator-role">Coordinación Técnica</span>
+                        <div class="coordinator-detail">
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:milton.solis@espoch.edu.ec">milton.solis@espoch.edu.ec</a>
+                        </div>
+                        <div class="coordinator-detail" style="margin-bottom: 0;">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>0999271474</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-requirements">
+                <h4><i class="fa-solid fa-clipboard-check"></i> Datos para Expresión de Interés</h4>
+                <p style="font-size: 0.9rem; color: #CBD5E1; margin-bottom: 15px;">Al comunicarte con la coordinación, por favor incluir la siguiente información:</p>
+                <ul>
+                    <li>Nombre de la institución educativa</li>
+                    <li>Nombre del docente tutor responsable</li>
+                    <li>Correo electrónico institucional de contacto</li>
+                    <li>Estado actual del proyecto vehicular</li>
+                    <li>Observaciones pertinentes al documento preliminar</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- =========================================================
+         CHATBOX INTERACTIVO
+         ========================================================= -->
+    <button class="chatbox-launcher" id="chatLauncher" aria-label="Abrir asistente virtual">
+        <span class="status-indicator"></span>
+        <i class="fa-solid fa-robot"></i>
+        <span>Asistente ECO 2027</span>
+    </button>
+
+    <aside class="chatbox-panel" id="chatPanel" aria-hidden="true">
+        <div class="chatbox-header">
+            <div class="chatbox-header-info">
+                <div class="chatbox-avatar">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <div>
+                    <h4>Asistente ECO Challenger</h4>
+                    <span>En línea</span>
+                </div>
+            </div>
+            <button class="chatbox-close" id="chatClose" aria-label="Cerrar chat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="chatbox-messages" id="chatMessages">
+            <div class="chat-msg bot">
+                ¡Hola! Soy el asistente oficial de <strong>ECO CHALLENGER ECUADOR 2027</strong>. Te brindaré toda la información que posea sobre la competencia.<br><br>¿Qué deseas consultar?
+            </div>
+        </div>
+
+        <div class="chatbox-suggestions" id="chatSuggestions">
+            <button type="button" class="suggestion-chip" data-q="¿Cuándo y dónde será la competencia?">Fecha y sede</button>
+            <button type="button" class="suggestion-chip" data-q="¿Cómo se mide el consumo de combustible?">Medición de consumo</button>
+            <button type="button" class="suggestion-chip" data-q="¿Cuál es la trayectoria en karting?">Antecedentes Karting</button>
+            <button type="button" class="suggestion-chip" data-q="¿Cómo me inscribo o envío expresión de interés?">Inscripción</button>
+        </div>
+
+        <form class="chatbox-input-area" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Escribe tu pregunta aquí..." autocomplete="off" required>
+            <button type="submit" aria-label="Enviar pregunta"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </aside>
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p style="color: #FFFFFF; font-weight: 600;">&copy; 2027 ECO CHALLENGER ECUADOR • Riobamba, Ecuador.</p>
+                <p>Coordinación Institucional: Escuela Superior Politécnica de Chimborazo (ESPOCH)</p>
+            </div>
+            <div class="footer-badge">
+                1.ª Competencia Nacional de Eficiencia Vehicular
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de animaciones, contador y motor de conocimiento del Chatbox -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Animaciones al hacer scroll
+            const reveals = document.querySelectorAll(".reveal");
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            reveals.forEach(el => revealOnScroll.observe(el));
+
+            // 2. Contador regresivo automático en días hacia Diciembre 2027
+            const targetDate = new Date("2027-12-01T08:00:00-05:00").getTime();
+            const daysEl = document.getElementById("cd-days");
+
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance <= 0) {
+                    daysEl.textContent = "000";
+                    return;
+                }
+
+                const days = Math.ceil(distance / (1000 * 60 * 60 * 24));
+                daysEl.textContent = String(days).padStart(3, "0");
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 60000);
+
+            // 3. Motor de Conocimiento del Chatbox
+            const chatLauncher = document.getElementById("chatLauncher");
+            const chatPanel = document.getElementById("chatPanel");
+            const chatClose = document.getElementById("chatClose");
+            const chatForm = document.getElementById("chatForm");
+            const chatInput = document.getElementById("chatInput");
+            const chatMessages = document.getElementById("chatMessages");
+            const suggestionsBox = document.getElementById("chatSuggestions");
+
+            chatLauncher.addEventListener("click", () => {
+                chatPanel.classList.toggle("open");
+                chatPanel.setAttribute("aria-hidden", !chatPanel.classList.contains("open"));
+                if (chatPanel.classList.contains("open")) {
+                    chatInput.focus();
+                }
+            });
+
+            chatClose.addEventListener("click", () => {
+                chatPanel.classList.remove("open");
+                chatPanel.setAttribute("aria-hidden", "true");
+            });
+
+            const knowledgeBase = [];
+
+            function normalizeText(str) {
+                return str
+                    .toLowerCase()
+                    .normalize("NFD")
+                    .replace(/[\u0300-\u036f]/g, "")
+                    .replace(/[^a-z0-9\s]/g, " ")
+                    .replace(/\s+/g, " ")
+                    .trim();
+            }
+
+            const stopWords = new Set([
+                "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "a",
+                "en", "con", "por", "para", "sin", "sobre", "entre", "que", "cual", "cuales",
+                "como", "donde", "cuando", "quien", "quienes", "es", "son", "ser", "esta", "estan",
+                "se", "su", "sus", "me", "mi", "mis", "lo", "le", "les", "y", "o", "u", "pero",
+                "mas", "muy", "ya", "hay", "tiene", "tienen", "puede", "pueden", "quiero", "saber"
+            ]);
+
+            function extractKeywords(text) {
+                return normalizeText(text)
+                    .split(" ")
+                    .filter(w => w.length > 2 && !stopWords.has(w));
+            }
+
+            function indexDocumentContent(doc, defaultTitle) {
+                const blocks = doc.querySelectorAll("section, .card-section, .hero-card, .countdown-banner, .video-caption-box, .contact-section, article, .rule-card, .timeline-item");
+                blocks.forEach(block => {
+                    const headingEl = block.querySelector("h2, h3, h4");
+                    const title = headingEl ? headingEl.innerText.trim() : defaultTitle;
+                    const paragraphs = Array.from(block.querySelectorAll("p, li, .hero-detail"))
+                        .map(el => el.innerText.replace(/\s+/g, " ").trim())
+                        .filter(t => t.length > 15);
+
+                    if (paragraphs.length > 0) {
+                        const combinedText = paragraphs.slice(0, 4).join(" ");
+                        knowledgeBase.push({
+                            title: title,
+                            text: combinedText,
+                            searchIndex: normalizeText(title + " " + combinedText)
+                        });
+                    }
+                });
+            }
+
+            // Indexar contenido interno
+            indexDocumentContent(document, "Competencia");
+
+            const fallbackDocs = [
+                {
+                    title: "Objetivo y Propulsión del Vehículo",
+                    text: "La competencia evalúa el diseño y construcción de prototipos de alta eficiencia energética propulsados exclusivamente por motores de combustión interna a gasolina, buscando maximizar la distancia recorrida por unidad de combustible (km/L)."
+                },
+                {
+                    title: "Recorrido Oficial y Medición Gravimétrica",
+                    text: "Los prototipos deben completar un recorrido oficial mínimo de 10 km dentro del tiempo límite establecido. El consumo de combustible se determina mediante pesaje gravimétrico de alta precisión antes y después de la prueba en pista."
+                },
+                {
+                    title: "Inspección Técnica y Requisitos de Seguridad",
+                    text: "Todos los vehículos pasarán por una inspección técnica obligatoria que verifica estructura antivuelco, sistema de frenos independientes, corte de emergencia, cinturón de seguridad de arnés, visibilidad del piloto y estanqueidad del sistema de combustible."
+                },
+                {
+                    title: "Equipos Participantes e Instituciones",
+                    text: "Pueden participar equipos conformados por estudiantes de universidades, escuelas politécnicas e institutos superiores tecnológicos del Ecuador, respaldados por un docente tutor responsable de la institución."
+                },
+                {
+                    title: "Trayectoria en Copa Karting Automotriz Interuniversidades",
+                    text: "El equipo organizador de la ESPOCH ha desarrollado múltiples ediciones de la Copa Karting Automotriz Interuniversidades (incluyendo la V edición en diciembre de 2019, la VI edición en mayo de 2022 con 60 pilotos de 10 instituciones, y ediciones posteriores hasta la X edición en 2026)."
+                },
+                {
+                    title: "Experiencia en Deporte Motor e Ingeniería Aplicada",
+                    text: "La coordinación del evento cuenta con amplia experiencia organizativa y técnica en rallys, trepadas de montaña, telemetría, simulación aerodinámica y optimización de trenes motrices."
+                }
+            ];
+
+            fallbackDocs.forEach(item => {
+                knowledgeBase.push({
+                    ...item,
+                    searchIndex: normalizeText(item.title + " " + item.text)
+                });
+            });
+
+            // Cargar silenciosamente información de los otros archivos del sitio
+            ["Reglamento.html", "Saber_más.html"].forEach(url => {
+                fetch(url)
+                    .then(res => {
+                        if (!res.ok) throw new Error("No disponible");
+                        return res.text();
+                    })
+                    .then(html => {
+                        const parser = new DOMParser();
+                        const extDoc = parser.parseFromString(html, "text/html");
+                        indexDocumentContent(extDoc, "Información General");
+                    })
+                    .catch(() => {});
+            });
+
+            function findBestAnswer(query) {
+                const normQuery = normalizeText(query);
+                const keywords = extractKeywords(query);
+
+                if (normQuery.includes("contacto") || normQuery.includes("correo") || normQuery.includes("telefono") || normQuery.includes("coordinador") || normQuery.includes("paul") || normQuery.includes("javier")) {
+                    return {
+                        found: true,
+                        answer: "Puedes comunicarte directamente con los coordinadores oficiales del evento:<br>• <strong>Paúl Montúfar</strong> (Coordinador General): <a href='mailto:paul.montufar@espoch.edu.ec'>paul.montufar@espoch.edu.ec</a> | Tel: 0985540377<br>• <strong>Javier Solís</strong> (Coordinación Técnica): <a href='mailto:milton.solis@espoch.edu.ec'>milton.solis@espoch.edu.ec</a> | Tel: 0999271474"
+                    };
+                }
+
+                if (keywords.length === 0) {
+                    return { found: false };
+                }
+
+                let bestMatch = null;
+                let highestScore = 0;
+
+                knowledgeBase.forEach(entry => {
+                    let score = 0;
+                    const normTitle = normalizeText(entry.title);
+
+                    keywords.forEach(kw => {
+                        if (normTitle.includes(kw)) score += 3;
+                        if (entry.searchIndex.includes(kw)) score += 1.5;
+                    });
+
+                    if (entry.searchIndex.includes(normQuery)) {
+                        score += 5;
+                    }
+
+                    if (score > highestScore) {
+                        highestScore = score;
+                        bestMatch = entry;
+                    }
+                });
+
+                if (bestMatch && highestScore >= 2.5) {
+                    return {
+                        found: true,
+                        answer: bestMatch.text
+                    };
+                }
+
+                return { found: false };
+            }
+
+            function appendMessage(htmlContent, sender = "bot") {
+                const msgDiv = document.createElement("div");
+                msgDiv.className = `chat-msg ${sender}`;
+                msgDiv.innerHTML = htmlContent;
+                chatMessages.appendChild(msgDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function handleUserQuestion(questionText) {
+                const trimmed = questionText.trim();
+                if (!trimmed) return;
+
+                appendMessage(trimmed, "user");
+
+                setTimeout(() => {
+                    const result = findBestAnswer(trimmed);
+
+                    if (result.found) {
+                        appendMessage(result.answer, "bot");
+                    } else {
+                        const fallbackHTML = `
+                            Por el momento no dispongo de información específica sobre esa consulta.
+                            <div class="chat-contact-box">
+                                Te recomendamos ponerte en contacto directo con la coordinación del evento para recibir atención personalizada:<br><br>
+                                <strong>• Paúl Montúfar</strong> (Coord. General)<br>
+                                <a href="mailto:paul.montufar@espoch.edu.ec">paul.montufar@espoch.edu.ec</a> • 0985540377<br><br>
+                                <strong>• Javier Solís</strong> (Coord. Técnica)<br>
+                                <a href="mailto:milton.solis@espoch.edu.ec">milton.solis@espoch.edu.ec</a> • 0999271474
+                            </div>
+                        `;
+                        appendMessage(fallbackHTML, "bot");
+                    }
+                }, 260);
+            }
+
+            chatForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const q = chatInput.value;
+                chatInput.value = "";
+                handleUserQuestion(q);
+            });
+
+            suggestionsBox.addEventListener("click", (e) => {
+                if (e.target.classList.contains("suggestion-chip")) {
+                    const q = e.target.getAttribute("data-q");
+                    handleUserQuestion(q);
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

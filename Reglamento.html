@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reglamento - ECO CHALLENGER ECUADOR 2027</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- MathJax para renderizar las fórmulas del Art. 12 -->
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --espoch-red: #C62828;
+            --espoch-dark-red: #8E0000;
+            --espoch-green: #2E7D32;
+            --espoch-dark-green: #1B5E20;
+            --espoch-gold: #E0A800;
+            --dark-slate: #14171A;
+            --slate-medium: #1E2329;
+            --bg-light: #F2F4F7;
+            --text-dark: #212529;
+            --text-muted: #5A626A;
+            --white: #FFFFFF;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Header / Navbar (Homologado con Página_principal.html) */
+        header {
+            background-color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border-top: 3px solid var(--espoch-red);
+        }
+
+        .navbar {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 25px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-sello {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-container:hover .logo-sello {
+            transform: scale(1.04);
+        }
+
+        .logo-text h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 900;
+            color: var(--dark-slate);
+            letter-spacing: 0.4px;
+            line-height: 1.15;
+        }
+
+        .logo-text span {
+            font-size: 0.74rem;
+            color: var(--espoch-green);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            font-family: 'Montserrat', sans-serif;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            font-size: 0.88rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+            position: relative;
+            padding: 6px 0;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--espoch-red);
+            transition: width 0.3s;
+        }
+
+        nav ul li a:hover::after, nav ul li a.active::after {
+            width: 100%;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: var(--espoch-red);
+        }
+
+        /* Hero Banner Sobrio y Contrastado */
+        .hero-subpage {
+            position: relative;
+            background: linear-gradient(105deg, rgba(16, 20, 24, 0.88) 0%, rgba(20, 24, 29, 0.74) 55%, rgba(20, 24, 29, 0.65) 100%),
+                        url('img/FONDO.png') center/cover no-repeat;
+            color: var(--white);
+            padding: 85px 25px 95px;
+            overflow: hidden;
+        }
+
+        .hero-subpage-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
+
+        .edition-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(255, 255, 255, 0.10);
+            color: #E2E8F0;
+            padding: 6px 15px;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+            border-left: 3px solid var(--espoch-red);
+            backdrop-filter: blur(6px);
+        }
+
+        .hero-subpage h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.65rem;
+            font-weight: 800;
+            line-height: 1.18;
+            text-transform: uppercase;
+            color: var(--white);
+            letter-spacing: -0.3px;
+            margin-bottom: 14px;
+            max-width: 820px;
+        }
+
+        .hero-subpage h2 span {
+            color: #F1F5F9;
+        }
+
+        .hero-subpage p {
+            font-size: 1.04rem;
+            color: #CBD5E1;
+            max-width: 720px;
+            font-weight: 400;
+        }
+
+        .quick-jumps {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-jump {
+            background-color: var(--espoch-red);
+            color: var(--white);
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+            transition: all 0.25s ease;
+        }
+
+        .btn-jump:hover {
+            background-color: var(--espoch-dark-red);
+            transform: translateY(-2px);
+        }
+
+        .btn-jump.green {
+            background-color: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            backdrop-filter: blur(6px);
+        }
+
+        .btn-jump.green:hover {
+            background-color: var(--espoch-green);
+            border-color: var(--espoch-green);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1300px;
+            margin: 40px auto 65px;
+            padding: 0 25px;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        /* Sidebar Navigation Estilizada */
+        .sidebar {
+            background: var(--white);
+            padding: 24px 18px;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+            border: 1px solid rgba(0,0,0,0.04);
+            border-top: 4px solid var(--espoch-green);
+            position: sticky;
+            top: 96px;
+            max-height: calc(100vh - 120px);
+            overflow-y: auto;
+        }
+
+        .sidebar::-webkit-scrollbar {
+            width: 5px;
+        }
+        .sidebar::-webkit-scrollbar-thumb {
+            background-color: #CBD5E1;
+            border-radius: 4px;
+        }
+
+        .sidebar h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-top: 16px;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border-color);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sidebar h3:first-child {
+            margin-top: 0;
+        }
+
+        .sidebar h3 i {
+            color: var(--espoch-red);
+        }
+
+        .sidebar ul {
+            list-style: none;
+            margin-bottom: 14px;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 3px;
+        }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 0.81rem;
+            font-weight: 600;
+            display: block;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border-left: 3px solid transparent;
+            transition: all 0.22s ease;
+        }
+
+        .sidebar ul li a:hover {
+            background-color: rgba(198, 40, 40, 0.06);
+            color: var(--espoch-red);
+            transform: translateX(3px);
+        }
+
+        .sidebar ul li a.active-link {
+            background-color: rgba(46, 125, 50, 0.09);
+            color: var(--espoch-dark-green);
+            border-left-color: var(--espoch-green);
+            font-weight: 700;
+        }
+
+        /* Tarjetas de Contenido */
+        .content-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .content-card {
+            position: relative;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+            border-top: 4px solid var(--espoch-red);
+            overflow: hidden;
+        }
+
+        .content-card.green-top {
+            border-top-color: var(--espoch-green);
+        }
+
+        .card-watermark {
+            position: absolute;
+            right: -12px;
+            top: 12px;
+            font-size: 6.5rem;
+            color: rgba(20, 23, 26, 0.025);
+            pointer-events: none;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--espoch-red);
+            margin-bottom: 8px;
+        }
+
+        .content-card.green-top .section-label {
+            color: var(--espoch-green);
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: currentColor;
+        }
+
+        .content-card > h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-bottom: 22px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border-color);
+            line-height: 1.25;
+        }
+
+        /* Bloques individuales de cada Artículo */
+        .article-block {
+            position: relative;
+            padding: 24px 26px;
+            margin-bottom: 18px;
+            border-radius: 12px;
+            background-color: #F8FAFC;
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--espoch-green);
+            scroll-margin-top: 105px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+        }
+
+        #anexos-tecnicos .article-block {
+            border-left-color: var(--espoch-red);
+        }
+
+        .article-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .article-block:hover {
+            background-color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(20, 23, 26, 0.06);
+        }
+
+        .article-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .article-block h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            line-height: 1.3;
+        }
+
+        .art-badge {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            padding: 3px 9px;
+            border-radius: 4px;
+            background-color: rgba(46, 125, 50, 0.09);
+            color: var(--espoch-dark-green);
+            flex-shrink: 0;
+        }
+
+        #anexos-tecnicos .art-badge {
+            background-color: rgba(198, 40, 40, 0.09);
+            color: var(--espoch-dark-red);
+        }
+
+        .article-block h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: var(--dark-slate);
+            margin-top: 20px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .article-block p {
+            margin-bottom: 12px;
+            color: #374151;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        .article-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Notice Box Sobrio */
+        .notice-box {
+            background: #F8FAFC;
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--espoch-gold);
+            padding: 20px 24px;
+            border-radius: 0 10px 10px 0;
+            font-size: 0.94rem;
+            color: #334155;
+            line-height: 1.65;
+        }
+
+        .notice-box strong {
+            color: var(--dark-slate);
+        }
+
+        .notice-box i {
+            color: var(--espoch-gold);
+            margin-right: 4px;
+        }
+
+        /* Ficha de Control (Anexo 3 C4) */
+        .quote-box {
+            background-color: var(--dark-slate);
+            color: #F1F5F9;
+            border-left: 4px solid var(--espoch-green);
+            padding: 22px 25px;
+            margin: 18px 0;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.85;
+            overflow-x: auto;
+        }
+
+        /* Tablas Técnicas Estilizadas */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 18px 0;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            background-color: var(--white);
+        }
+
+        table th, table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            text-align: left;
+        }
+
+        table th:last-child, table td:last-child {
+            border-right: none;
+        }
+
+        table tr:last-child td {
+            border-bottom: none;
+        }
+
+        table th {
+            background-color: var(--dark-slate);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            border-bottom: 3px solid var(--espoch-green);
+        }
+
+        table tr:nth-child(even) {
+            background-color: #F8FAFC;
+        }
+
+        table tr:hover td {
+            background-color: rgba(46, 125, 50, 0.04);
+        }
+
+        /* =========================================================
+           CHATBOX INTERACTIVO (ECO CHALLENGER BOT)
+           ========================================================= */
+        .chatbox-launcher {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 2000;
+            background: linear-gradient(135deg, var(--espoch-red) 0%, var(--espoch-dark-red) 100%);
+            color: var(--white);
+            border: none;
+            border-radius: 50px;
+            padding: 14px 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.86rem;
+            cursor: pointer;
+            box-shadow: 0 10px 28px rgba(198, 40, 40, 0.38);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .chatbox-launcher:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 32px rgba(198, 40, 40, 0.48);
+        }
+
+        .chatbox-launcher .status-indicator {
+            width: 9px;
+            height: 9px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            box-shadow: 0 0 0 2px rgba(255,255,255,0.4);
+        }
+
+        .chatbox-panel {
+            position: fixed;
+            bottom: 86px;
+            right: 24px;
+            width: 390px;
+            max-width: calc(100vw - 32px);
+            height: 500px;
+            max-height: calc(100vh - 115px);
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 2001;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(18px) scale(0.97);
+            transition: opacity 0.25s ease, transform 0.25s ease;
+        }
+
+        .chatbox-panel.open {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0) scale(1);
+        }
+
+        .chatbox-header {
+            background: var(--dark-slate);
+            color: var(--white);
+            padding: 16px 18px;
+            border-bottom: 3px solid var(--espoch-red);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chatbox-header-info {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+        }
+
+        .chatbox-avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--espoch-green);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .chatbox-header h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.94rem;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .chatbox-header span {
+            font-size: 0.73rem;
+            color: #94A3B8;
+            display: block;
+        }
+
+        .chatbox-close {
+            background: rgba(255,255,255,0.08);
+            border: none;
+            color: #CBD5E1;
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .chatbox-close:hover {
+            background: var(--espoch-red);
+            color: var(--white);
+        }
+
+        .chatbox-messages {
+            flex: 1;
+            padding: 16px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: #F4F6F9;
+        }
+
+        .chat-msg {
+            max-width: 86%;
+            padding: 11px 14px;
+            border-radius: 12px;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            word-wrap: break-word;
+        }
+
+        .chat-msg.bot {
+            align-self: flex-start;
+            background: var(--white);
+            color: var(--text-dark);
+            border: 1px solid var(--border-color);
+            border-bottom-left-radius: 3px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+
+        .chat-msg.user {
+            align-self: flex-end;
+            background: var(--espoch-red);
+            color: var(--white);
+            border-bottom-right-radius: 3px;
+        }
+
+        .chat-contact-box {
+            margin-top: 8px;
+            padding: 9px 11px;
+            background: #FFF8F8;
+            border-left: 3px solid var(--espoch-red);
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        .chat-contact-box a {
+            color: var(--espoch-red);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .chatbox-suggestions {
+            padding: 8px 12px;
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: thin;
+        }
+
+        .suggestion-chip {
+            white-space: nowrap;
+            background: #F1F5F9;
+            border: 1px solid #CBD5E1;
+            color: var(--dark-slate);
+            border-radius: 20px;
+            padding: 5px 11px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .suggestion-chip:hover {
+            background: var(--espoch-green);
+            border-color: var(--espoch-green);
+            color: var(--white);
+        }
+
+        .chatbox-input-area {
+            display: flex;
+            padding: 10px 12px;
+            background: var(--white);
+            border-top: 1px solid var(--border-color);
+            gap: 8px;
+        }
+
+        .chatbox-input-area input {
+            flex: 1;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 9px 12px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 0.86rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .chatbox-input-area input:focus {
+            border-color: var(--espoch-red);
+        }
+
+        .chatbox-input-area button {
+            background: var(--espoch-red);
+            color: var(--white);
+            border: none;
+            border-radius: 8px;
+            width: 40px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .chatbox-input-area button:hover {
+            background: var(--espoch-dark-red);
+        }
+
+        /* Footer (Idéntico a Página_principal.html) */
+        footer {
+            background-color: var(--dark-slate);
+            color: var(--white);
+            padding: 38px 25px;
+            border-top: 3px solid var(--espoch-green);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-content p {
+            font-size: 0.9rem;
+            color: #94A3B8;
+        }
+
+        .footer-badge {
+            background-color: rgba(255,255,255,0.07);
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: #E2E8F0;
+            font-weight: 600;
+            border-left: 3px solid var(--espoch-red);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: relative;
+                top: 0;
+                max-height: none;
+            }
+            .hero-subpage h2 {
+                font-size: 2.1rem;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .content-card {
+                padding: 26px 20px;
+            }
+            .article-block {
+                padding: 18px;
+            }
+            .chatbox-panel {
+                right: 16px;
+                bottom: 80px;
+            }
+            .chatbox-launcher {
+                right: 16px;
+                bottom: 18px;
+                padding: 12px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Barra de Navegación -->
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <img src="img/Logo.png" alt="Sello ESPOCH" class="logo-sello">
+                <div class="logo-text">
+                    <h1>ECO CHALLENGER ECUADOR 2027</h1>
+                    <span>Desafío Interuniversitario de Eficiencia Vehicular</span>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="Página_principal.html">Inicio</a></li>
+                    <li><a href="Reglamento.html" class="active">Reglamento</a></li>
+                    <li><a href="Saber_más.html">Trayectoria</a></li>
+                    <li><a href="Página_principal.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Principal Sobrio y Contrastado -->
+    <section class="hero-subpage">
+        <div class="hero-subpage-container">
+            <div>
+                <div class="edition-tag">
+                    <i class="fa-solid fa-file-contract"></i> Normativa Técnica • Primera Edición
+                </div>
+                <h2>Reglamento Tentativo y <span>Anexos Técnicos</span></h2>
+                <p>Especificaciones de diseño, seguridad vehicular, control de consumo de combustible y procedimientos de revisión técnica para ECO CHALLENGER ECUADOR 2027.</p>
+            </div>
+            <div class="quick-jumps">
+                <a href="#articulos" class="btn-jump"><i class="fa-solid fa-scale-balanced"></i> Artículos 1 – 17</a>
+                <a href="#anexos-tecnicos" class="btn-jump green"><i class="fa-solid fa-wrench"></i> Anexos Técnicos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenedor Principal -->
+    <div class="container">
+        
+        <!-- Sidebar de Navegación del Documento -->
+        <aside class="sidebar">
+            <h3><i class="fa-solid fa-compass"></i> Navegación</h3>
+            <ul>
+                <li><a href="#introduccion" class="active-link">Presentación</a></li>
+            </ul>
+            <h3><i class="fa-solid fa-book-open"></i> Reglamento General</h3>
+            <ul>
+                <li><a href="#art1">Art. 1: Objetivo</a></li>
+                <li><a href="#art2">Art. 2: Participantes</a></li>
+                <li><a href="#art3">Art. 3: Motor y Diseño</a></li>
+                <li><a href="#art4">Art. 4: Configuración y Límites</a></li>
+                <li><a href="#art5">Art. 5: Protección y Piloto</a></li>
+                <li><a href="#art6">Art. 6: Evacuación y Visibilidad</a></li>
+                <li><a href="#art7">Art. 7: Freno, Dirección y Ruedas</a></li>
+                <li><a href="#art8">Art. 8: Aislamiento y Protecciones</a></li>
+                <li><a href="#art9">Art. 9: Arranque y Emergencia</a></li>
+                <li><a href="#art10">Art. 10: Gasolina Oficial</a></li>
+                <li><a href="#art11">Art. 11: Medición y Resultado</a></li>
+                <li><a href="#art12">Art. 12: Prácticas e Intentos</a></li>
+                <li><a href="#art13">Art. 13: Circulación e Interrupciones</a></li>
+                <li><a href="#art14">Art. 14: Clasificación y Reclamaciones</a></li>
+                <li><a href="#art15">Art. 15: Documentación e Inspección</a></li>
+                <li><a href="#art16">Art. 16: Responsabilidades y Sanciones</a></li>
+                <li><a href="#art17">Art. 17: Confirmación Oficial</a></li>
+            </ul>
+            <h3><i class="fa-solid fa-gears"></i> Anexos Técnicos</h3>
+            <ul>
+                <li><a href="#anexo1">Anexo 1: Seguridad y Pruebas</a></li>
+                <li><a href="#anexo2">Anexo 2: Medición y Operación</a></li>
+                <li><a href="#anexo3">Anexo 3: Revisión Técnica</a></li>
+            </ul>
+        </aside>
+
+        <!-- Contenido Central -->
+        <main class="content-wrapper" id="reglamento">
+            
+            <!-- Introducción -->
+            <section id="introduccion" class="content-card">
+                <i class="fa-solid fa-file-shield card-watermark"></i>
+                <span class="section-label">Documento Preliminar</span>
+                <h3>Reglamento Tentativo de Participación</h3>
+                <div class="notice-box">
+                    <strong><i class="fa-solid fa-triangle-exclamation"></i> Alcance del Documento:</strong> Documento para instituciones interesadas. Presenta las condiciones previstas para orientar la preparación y recibir observaciones. Las reglas y valores son tentativos; no constituyen convocatoria definitiva, aprobación institucional ni autorización para construir o probar elementos críticos sin revisión técnica. La fecha exacta se confirmará por comunicación oficial.
+                </div>
+            </section>
+
+            <!-- Reglamento General -->
+            <section id="articulos" class="content-card green-top">
+                <i class="fa-solid fa-scale-balanced card-watermark"></i>
+                <span class="section-label">Bases de Competición</span>
+                <h3>Reglamento General de la Competencia</h3>
+
+                <div id="art1" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 1 - Objetivo</h4>
+                        <span class="art-badge">Art. 01</span>
+                    </div>
+                    <p>Gana el vehículo que obtenga el mayor rendimiento en km/L, completando el recorrido dentro del tiempo máximo. Se compite en una sola categoría de prototipos monoplaza a gasolina.</p>
+                </div>
+
+                <div id="art2" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 2 - Participantes</h4>
+                        <span class="art-badge">Art. 02</span>
+                    </div>
+                    <p>Participan universidades e institutos tecnológicos: un equipo y un vehículo por institución. Cada equipo contará con aval institucional, estudiantes de la institución, tutor docente, capitán y piloto titular; podrá registrar un suplente. El número de integrantes es libre. No se exige edad mínima. Los menores de 18 años presentarán autorización de su representante legal y estarán acompañados por un adulto responsable. Su admisión exige cobertura y autorización institucional aplicables. Todos los pilotos aprobarán conducción, ajuste de mandos y evacuación.</p>
+                </div>
+
+                <div id="art3" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 3 - Motor y libertad de diseño</h4>
+                        <span class="art-badge">Art. 03</span>
+                    </div>
+                    <p>El motor será de cuatro tiempos, con inyección electrónica y aspiración natural. Son libres la cilindrada, número de cilindros, motor comercial o propio, modificaciones, ECU, calibración, refrigeración, materiales, fabricación, suspensión y transmisión. Se admiten componentes comerciales o desarrollados por los equipos. No se exige telemetría ni fabricación propia. Se prohíben carburadores, sobrealimentación y asistencia híbrida a la propulsión. Toda solución no restringida es libre si cumple seguridad y permite verificar el consumo.</p>
+                </div>
+
+                <div id="art4" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 4 - Configuración y límites</h4>
+                        <span class="art-badge">Art. 04</span>
+                    </div>
+                    <p>Se admiten tres o cuatro ruedas, carrocería abierta o cerrada y piloto sentado o semirrecostado, con los pies hacia delante. El vehículo cumplirá simultáneamente con los siguientes parámetros:</p>
+                    
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Parámetro</th>
+                                    <th>Límite</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Longitud total</td>
+                                    <td>Máximo 3.500 mm</td>
+                                </tr>
+                                <tr>
+                                    <td>Ancho total</td>
+                                    <td>Máximo 1.300 mm</td>
+                                </tr>
+                                <tr>
+                                    <td>Altura total</td>
+                                    <td>Menor de 1.000 mm</td>
+                                </tr>
+                                <tr>
+                                    <td>Distancia entre ejes</td>
+                                    <td>Mínimo 1.000 mm</td>
+                                </tr>
+                                <tr>
+                                    <td>Ancho de vía</td>
+                                    <td>Mínimo 500 mm</td>
+                                </tr>
+                                <tr>
+                                    <td>Altura / ancho de vía</td>
+                                    <td>Menor de 1,25</td>
+                                </tr>
+                                <tr>
+                                    <td>Masa sin piloto e incluido el lastre</td>
+                                    <td>Máximo 140 kg</td>
+                                </tr>
+                                <tr>
+                                    <td>Radio de giro hasta la rueda exterior</td>
+                                    <td>Máximo 8 m en ambos sentidos</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>El ancho de vía se mide entre los centros de contacto con el suelo de las ruedas más exteriores. Se verificará el vehículo completo en configuración de competencia.</p>
+                </div>
+
+                <div id="art5" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 5 - Protección y equipo del piloto</h4>
+                        <span class="art-badge">Art. 05</span>
+                    </div>
+                    <p>Se exige estructura antivuelco unida al chasis o monocasco, más ancha que los hombros, con separación mínima de 50 mm alrededor del casco y resistencia mínima de 700 N según el ensayo del anexo técnico. El piloto usará arnés de al menos cinco puntos instalado según el fabricante, casco certificado de motociclismo o automovilismo con protección ocular, traje y guantes resistentes al fuego y calzado cerrado. Los elementos estarán en buen estado y se ajustarán al piloto. Las certificaciones admitidas se detallan en el anexo integrado.</p>
+                    <p>La masa del piloto con su equipo será de al menos 50 kg. Si no la alcanza, se añadirá lastre sólido, fijado y precintable, fuera del espacio de evacuación. Se comprobará con cada piloto que conduzca.</p>
+                </div>
+
+                <div id="art6" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 6 - Evacuación y visibilidad</h4>
+                        <span class="art-badge">Art. 06</span>
+                    </div>
+                    <p>Cada piloto saldrá sin ayuda en un máximo de 10 segundos desde la orden, comenzando en posición de conducción, con arnés abrochado y equipo completo. La carrocería cerrada abrirá desde dentro y desde fuera, sin herramientas. Se prohíbe cerrar el acceso con cinta exterior. Habrá visibilidad directa hacia delante y ambos lados. Se admiten espejos o cámaras para visión posterior; si falla el único sistema disponible, el vehículo se retirará de forma segura.</p>
+                </div>
+
+                <div id="art7" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 7 - Freno, dirección y ruedas</h4>
+                        <span class="art-badge">Art. 07</span>
+                    </div>
+                    <p>Se permite un único sistema de frenado. Deberá detener el vehículo con estabilidad, funcionar con motor apagado y accionarse sin soltar la dirección. Todos los vehículos aprobarán las pruebas de frenado y estabilidad del anexo técnico. La dirección será precisa, sin holguras peligrosas y con topes que eviten interferencias. Una dirección electrónica conservará control seguro ante fallas. No se admite conducción remota. Ruedas y neumáticos soportarán las cargas y velocidades de uso, sin daños ni refuerzos expuestos y sin exceder la presión del fabricante.</p>
+                </div>
+
+                <div id="art8" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 8 - Aislamiento y protecciones</h4>
+                        <span class="art-badge">Art. 08</span>
+                    </div>
+                    <p>Una separación rígida y resistente al fuego aislará al piloto del motor, combustible y batería; los pasos de cables y tuberías estarán protegidos y sellados. El piso impedirá el contacto del cuerpo con el suelo. Las piezas estarán firmemente sujetas, sin bordes peligrosos. Cadenas, correas, engranajes y otras partes móviles tendrán resguardos. El escape descargará fuera de la carrocería, sin fugas, alejado del piloto y combustible y protegido contra contacto accidental.</p>
+                </div>
+
+                <div id="art9" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 9 - Arranque, electricidad y emergencia</h4>
+                        <span class="art-badge">Art. 09</span>
+                    </div>
+                    <p>El arranque será accionado por el piloto y no podrá impulsar las ruedas. El vehículo permanecerá detenido con el motor encendido sin transmitir movimiento. Se permite apagar y reiniciar el motor durante el recorrido. El acelerador volverá al reposo al soltarlo. Dos cortes de emergencia, interior y exterior identificado, detendrán motor y bomba de gasolina e impedirán el rearranque involuntario, conservando freno y dirección. La batería estará sujeta, con terminales protegidos y fusibles adecuados. Solo alimentará arranque, inyección, encendido, instrumentación y seguridad; nunca asistirá la tracción.</p>
+                </div>
+
+                <div id="art10" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 10 - Gasolina oficial</h4>
+                        <span class="art-badge">Art. 10</span>
+                    </div>
+                    <p>Se utilizará exclusivamente gasolina suministrada por la organización. Se prohíben aditivos, mezclas y reservas ocultas. El depósito y las líneas serán estancos, inspeccionables, firmemente sujetos y protegidos del calor y roce. Se admiten sistemas con retorno o sin retorno, siempre que todo el consumo quede medido. Solo personal autorizado abastecerá combustible, con el motor apagado y en la zona designada. La organización publicará la especificación de la gasolina y controlará su uniformidad.</p>
+                </div>
+
+                <div id="art11" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 11 - Medición y resultado</h4>
+                        <span class="art-badge">Art. 11</span>
+                    </div>
+                    <p>La organización medirá el combustible antes y después de cada intento, con jueces externos imparciales y un representante del equipo. Ambos firmarán el registro. Se aplicará el método e instrumentos del anexo técnico, con control de precintos y sin pérdidas ni manipulación. Las lecturas de ECU u otros instrumentos del equipo no sustituyen la medición oficial.</p>
+                    <p><strong>Rendimiento en km/L</strong> = distancia oficial en km / gasolina consumida en L. Cuando se mida por masa: litros consumidos = masa consumida en kg / densidad del combustible oficial en kg/L. La densidad y temperatura de referencia serán comunes. No se validarán consumos inferiores al umbral fiable del instrumento. La electricidad auxiliar no se incluye en la clasificación; el resultado representa rendimiento de gasolina.</p>
+                </div>
+
+                <div id="art12" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 12 - Prácticas y tres intentos</h4>
+                        <span class="art-badge">Art. 12</span>
+                    </div>
+                    <p>Las prácticas serán independientes y requerirán inspección aprobada. Cada equipo tendrá hasta tres intentos oficiales. El recorrido tendrá el menor número entero de vueltas que alcance al menos 10 km: $N = \text{redondeo hacia arriba de } 10 / L$, con $L$ en km. La distancia oficial será $D = N \times L$. El tiempo máximo será $4 \times D$ minutos (velocidad media mínima de 15 km/h), incluidas las detenciones. El límite instantáneo será 25 km/h; podrán señalizarse límites menores en curvas o zonas de riesgo tras inspeccionar la pista. Se cronometrará desde la señal de salida hasta completar la última vuelta, con resolución de 0,1 s y sin redondear a favor el límite de tiempo. Se permite calentar el motor en la zona designada antes de la medición inicial. La salida será con vehículo detenido y motor apagado. La señal habilita el arranque e inicia el tiempo; desde ese momento el intento cuenta, aunque no arranque o no finalice. Al completar el recorrido se apagará el motor y se trasladará el vehículo a medición sin nuevo encendido ni manipulación del combustible. La organización asignará oportunidades equivalentes a todos.</p>
+                </div>
+
+                <div id="art13" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 13 - Circulación e interrupciones</h4>
+                        <span class="art-badge">Art. 13</span>
+                    </div>
+                    <p>Se permite adelantar en cualquier lugar con espacio y visibilidad suficientes, sin contacto ni obligar a otro vehículo a frenar o desviarse. Quien adelanta es responsable de la maniobra; el adelantado mantendrá trayectoria predecible. Se exige aviso acústico operativo. Se obedecerán las señales y restricciones temporales. Se prohíben circular contra el sentido, bloquear, reparar en pista o detenerse para obstaculizar. Fuera de pista se moverán los vehículos con motor apagado, salvo zona de pruebas autorizada.</p>
+                    <p>La dirección suspenderá actividades por condiciones inseguras. Un intento interrumpido por orden de dirección y causa ajena al equipo se repetirá sin descontarlo. La ayuda por seguridad siempre está permitida; los empujones, remolques o ayudas para continuar invalidan el intento. Si el vehículo falla, el piloto se apartará cuando sea seguro y obedecerá a los comisarios; ante peligro inmediato evacuará.</p>
+                </div>
+
+                <div id="art14" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 14 - Clasificación y reclamaciones</h4>
+                        <span class="art-badge">Art. 14</span>
+                    </div>
+                    <p>Se toma el mejor intento válido. Invalidan el intento: exceder el tiempo, omitir vueltas, recibir propulsión no permitida, ayuda externa para continuar, alterar precintos o impedir una medición confiable. En empate se compara el segundo mejor resultado y luego el tercero; si no se resuelve, se comparte posición. Se publicarán resultados provisionales y motivos de invalidez. Las reclamaciones escritas se presentarán en 30 minutos desde su publicación y serán resueltas por un jurado sin conflicto de interés antes del resultado definitivo.</p>
+                </div>
+
+                <div id="art15" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 15 - Documentación e inspección</h4>
+                        <span class="art-badge">Art. 15</span>
+                    </div>
+                    <p>Se entregará un expediente digital breve con aval institucional, integrantes y pilotos, autorizaciones aplicables, ficha dimensional y de masa, esquemas de combustible y electricidad, descripción del freno y estructura antivuelco y evidencia de componentes críticos. Se admiten croquis, fotografías y fichas del fabricante. No se exigen memorias extensas ni planos de componentes comerciales.</p>
+                    <p>Ningún vehículo ingresará a pista sin aprobar inspección técnica y pruebas. Las observaciones de seguridad se corregirán y reinspeccionarán. Toda modificación que afecte seguridad o medición se declarará y aprobará antes de volver a pista. Un impacto o falla estructural exige nueva inspección.</p>
+                </div>
+
+                <div id="art16" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 16 - Responsabilidades y sanciones</h4>
+                        <span class="art-badge">Art. 16</span>
+                    </div>
+                    <p>Pilotos y capitán asistirán a la charla de seguridad. El vehículo llevará números de al menos 100 mm de alto, de color contrastante, delante y a ambos lados, y puntos de remolque accesibles e identificados. Cada box contará con un extintor ABC de al menos 4,5 kg, con mantenimiento vigente, operativo y accesible. Se mantendrán libres las rutas de rescate y se prohíben llamas, tabaco y chispas en zonas de combustible. Ningún juez decidirá sobre su propio equipo.</p>
+                    <p>Las fallas de seguridad suspenden el acceso a pista. Las infracciones del intento lo invalidan. La adulteración deliberada de gasolina o mediciones y la conducta peligrosa grave causarán descalificación mediante resolución motivada. Las decisiones se registrarán y podrán reclamarse conforme al artículo 14.</p>
+                </div>
+
+                <div id="art17" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Artículo 17 - Confirmación y comunicación oficial</h4>
+                        <span class="art-badge">Art. 17</span>
+                    </div>
+                    <p>Los anexos describen los procedimientos previstos y también están sujetos a revisión. La organización prevé publicar al menos 120 días antes del evento la fecha exacta, plano y longitud de pista, vueltas, tiempo máximo calculado y combustible. Se prevé cerrar inscripciones 45 días antes, recibir expedientes 30 días antes y publicar turnos 7 días antes. La inscripción se plantea sin costo; se confirmará en la convocatoria. Cada institución contemplará construcción, transporte, alojamiento y alimentación.</p>
+                    <p>La convocatoria definitiva establecerá cupos, inscripción y condiciones de participación. Las instituciones podrán manifestar interés y presentar observaciones desde esta etapa; ello no reserva una plaza. Toda modificación se comunicará a las instituciones registradas mediante una versión fechada, antes de exigir su cumplimiento.</p>
+                    <p>Antes de aprobar la versión definitiva se validarán la pista, la instrumentación y los ensayos de frenado, estabilidad y protección antivuelco. El sistema único de freno y la admisión de pilotos sin edad mínima requieren revisión técnica e institucional específica, así como cobertura aplicable. Los valores de ensayo aquí incluidos no acreditan por sí solos la seguridad de un vehículo.</p>
+                    
+                    <h5>Información que se confirmará</h5>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Dato</th>
+                                    <th>Cómo se cierra</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Pista</td>
+                                    <td>Medición de longitud, plano y evaluación de curvas y escapatorias; cálculo de vueltas y tiempo según artículo 12.</td>
+                                </tr>
+                                <tr>
+                                    <td>Instrumentos</td>
+                                    <td>Confirmar disponibilidad, capacidad e incertidumbre de balanza, densímetro, cronometraje y medición de velocidad.</td>
+                                </tr>
+                                <tr>
+                                    <td>Gasolina</td>
+                                    <td>Documento del proveedor que identifique octanaje RON y contenido de etanol del lote.</td>
+                                </tr>
+                                <tr>
+                                    <td>Operación y cobertura</td>
+                                    <td>Fecha, capacidad del sitio, servicios de emergencia y cobertura escrita que incluya los pilotos admitidos.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ANEXOS TÉCNICOS -->
+            <section id="anexos-tecnicos" class="content-card">
+                <i class="fa-solid fa-gears card-watermark"></i>
+                <span class="section-label">Protocolos de Verificación</span>
+                <h3>Anexos Técnicos y Procedimientos</h3>
+
+                <div id="anexo1" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Anexo 1 - Inspección y pruebas de seguridad</h4>
+                        <span class="art-badge">Anexo 01</span>
+                    </div>
+                    <p><strong>Artículo A1 (Equipo personal):</strong> Cascos aceptados: ECE 22.05 o 22.06; DOT FMVSS 218; Snell M2015, M2020, SA2015 o SA2020; FIA 8859-2015 o 8860-2010. Se admite casco integral o de tres cuartos con visor o gafas; no casco industrial, de bicicleta o sin etiqueta identificable. Traje enterizo: FIA 8856-2000 o 8856-2018, o SFI 3.2A/3 o superior. Guantes: FIA 8856-2000/2018 o SFI 3.3/1 o superior. No se admite sustituir ropa resistente al fuego por traje de karting sin esa propiedad. Se usarán calcetines de algodón o resistentes al fuego, sin piel expuesta ni ropa sintética fundible bajo el traje. Arnés para automovilismo con identificación del fabricante, instrucciones y vida útil vigente; no se exige una marca. Se admitirá equipo prestado que ajuste correctamente. Cualquier deterioro, impacto o vencimiento indicado por el fabricante impide su uso.</p>
+                    
+                    <p><strong>Artículo A2 (Frenado):</strong> Se admite un solo sistema, que actuará al menos sobre las dos ruedas de un eje; no se admiten frenos que presionen directamente el neumático. Se verificará ausencia de fugas y fijación de componentes. Prueba estática: con masa de uso, sostener el vehículo 30 s en pendiente del 20 % (11,3°), orientado cuesta arriba y cuesta abajo, sin desplazamiento. Prueba dinámica: en pavimento seco, recto, plano y cerrado, detener desde 25 km/h en un máximo de 10 m desde el inicio de aplicación del freno, sin giro ni desviación peligrosa. Se aprobarán dos detenciones consecutivas. Primero se comprobará a baja velocidad y luego se aumentará progresivamente; se dispondrá de escapatoria y personal de respuesta. La dirección técnica no ejecutará la prueba si el área no permite hacerla de forma segura.</p>
+                    
+                    <p><strong>Artículo A3 (Estabilidad y estructura):</strong> Estabilidad lateral: vehículo inclinado 20° hacia cada lado durante 10 s, con ruedas orientadas rectas y masa de uso reproducida mediante lastre fijado en la posición del piloto. No deberá iniciarse el vuelco ni desprenderse componentes. Se usarán plataforma y retenciones de seguridad que no sostengan el vehículo durante la lectura. No se realizará el ensayo lateral con una persona dentro. Antivuelco: con el vehículo sujeto y sin piloto, aplicar de forma controlada 700 N durante 10 s, por separado en dirección vertical descendente, lateral y longitudinal, en la zona superior de protección, mediante apoyo que distribuya la carga. Se registrará la deformación durante y después: no se admiten fisuras, solturas, deformación residual ni invasión del espacio de protección del casco. La prueba es un mínimo de inspección y no sustituye el diseño estructural. Antes de construir, el tutor técnico validará la estructura y anclajes para las masas y cargas previsibles del vehículo.</p>
+                    
+                    <p><strong>Artículo A4 (Pilotos y funciones):</strong> Cada piloto demostrará arranque, dirección, frenado, señales y evacuación. La visibilidad directa abarcará el frente y hasta 90° a cada lado del eje longitudinal, con arnés ajustado; podrá mover la cabeza sin salir de la protección. Se probará cada corte de emergencia con motor encendido: motor y bomba se detendrán y no habrá rearranque hasta rearmar. Se verificará el arranque con ruedas motrices elevadas para comprobar ausencia de tracción. La evacuación se repetirá por piloto hasta corregir observaciones; nadie accederá a prácticas antes de aprobar.</p>
+                </div>
+
+                <div id="anexo2" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Anexo 2 - Medición y operación</h4>
+                        <span class="art-badge">Anexo 02</span>
+                    </div>
+                    <p><strong>Artículo B1 (Combustible e instrumentos):</strong> Se usará gasolina comercial sin plomo de octanaje mínimo 92 RON y etanol no superior al 10 % en volumen. La especificación exacta y evidencia del proveedor se publicarán 120 días antes. Se utilizará un mismo lote por clase única de resultados y se conservará una muestra sellada. Si cambia el lote durante los intentos, se suspenderá la clasificación afectada hasta restituir condiciones iguales; no se mezclarán resultados de lotes distintos sin repetirlos en condiciones comunes. Método obligatorio: gravimetría de un conjunto de depósito desmontable que incluya toda reserva de combustible a bordo. Se permiten conexiones rápidas estancas y un circuito con retorno al mismo depósito; el retorno nunca se desechará. La organización comprobará que desmontar y pesar no produzca pérdidas. Balanza con resolución de 0,01 g o mejor y capacidad suficiente para el conjunto. Se verificarán cero y masas patrón que abarquen la carga real al inicio de cada jornada y tras movimientos o anomalías. Se estimará la incertidumbre del consumo; solo es válido un consumo de al menos 100 veces la resolución y con incertidumbre expandida relativa no superior al 2 % (k aproximadamente 2).</p>
+                    
+                    <p><strong>Artículo B2 (Secuencia de medición):</strong> Antes: estabilizar nivel de combustible en líneas, retorno y riel; apagar y despresurizar de forma controlada sin perder combustible; aislar y pesar el conjunto; reinstalar y precintar. La masa inicial es el promedio de tres lecturas estables, cuya dispersión no excederá dos divisiones de la balanza. El estado de llenado del circuito se documentará y reproducirá al terminar. No se volverá a cebar ni arrancar fuera del combustible contabilizado. Se prohíbe rellenar entre pesajes. Después: apagar tras la meta y entregar a jueces en un máximo de 5 min, sin arrancar ni manipular el sistema. Repetir aislamiento, control de combustible retenido y tres pesajes. La diferencia de masas determina el consumo. Se invalidará ante fugas, pérdida al desconectar, rotura de precintos, pesajes inestables o estados de circuito no equivalentes. Si el consumo es demasiado pequeño para medirlo, no habrá clasificación de ese intento; podrá usarse otra de las tres oportunidades. Si el fallo es del instrumento oficial, se repetirá sin descuento. Se determinará la densidad del lote a 20 ± 0,5 °C con instrumento verificado, registrando temperatura y densidad en kg/L. Se utilizará el mismo valor del lote en todos los cálculos. El orden se decidirá con datos sin redondear; diferencias no distinguibles por la incertidumbre se tratarán como empate conforme al artículo 14. El acta incluirá masas, densidad, distancia, tiempo, incertidumbre, precintos, piloto y firmas.</p>
+                    
+                    <p><strong>Artículo B3 (Pista, señales y turnos):</strong> Se escalonarán las salidas al menos 60 s. La capacidad simultánea se fijará según la pista medida; no se abrirá pista sin control de acceso, comisarios, comunicación, atención de emergencias y medios contra incendios. Verde: circulación autorizada. Amarilla: reducir velocidad, no adelantar. Roja: interrumpir y detenerse de forma segura según comisarios. Negra con número: abandonar pista y presentarse a dirección. Bandera a cuadros: fin del intento. La velocidad se controlará con instrumento oficial verificado; exceder el límite invalida el intento. No se compite con lluvia ni agua acumulada; al reaparecer condiciones secas dirección inspeccionará antes de reabrir. Los equipos se presentarán 10 min antes del turno; no estar listos a la señal de llamada inicia una tolerancia de 5 min, después de la cual se pierde esa oportunidad. No se permite alcohol ni drogas que alteren conducción; ante incapacidad observable se suspenderá al piloto. El responsable de seguridad comprobará cobertura aplicable a cada piloto, incluidos menores, antes de admitirlo. No se reducirá esta exigencia mediante una autorización familiar.</p>
+                </div>
+
+                <div id="anexo3" class="article-block">
+                    <div class="article-header-row">
+                        <h4>Anexo 3 - Procedimiento de revisión técnica</h4>
+                        <span class="art-badge">Anexo 03</span>
+                    </div>
+                    <p><strong>Artículo C1 (Resultado de la revisión):</strong> Cada control registra requisito, instrumento o evidencia, valor observado, resultado y juez. Cumple exige alcanzar el límite publicado y presentar la evidencia requerida. No cumple exige corrección y reinspección antes de entrar a pista. No aplica solo se usa en elementos opcionales ausentes, con justificación del juez; nunca en requisitos de seguridad. Una lectura dudosa se repite con mejor resolución, sin conceder tolerancias adicionales. El equipo puede presenciar y reclamar según el artículo 14.</p>
+                    
+                    <p><strong>Artículo C2 (Cómo se comprueba cada requisito):</strong></p>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Control</th>
+                                    <th>Método y aceptación</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Dimensiones y giro</td>
+                                    <td>Cinta métrica, regla y escuadra sobre suelo nivelado; límites del artículo 4. Longitud y ancho máximos con ruedas rectas; altura desde suelo. Giro según C3.</td>
+                                </tr>
+                                <tr>
+                                    <td>Ejes y ancho de vía</td>
+                                    <td>Medir distancia entre centros de ejes. En tres ruedas, usar el eje del par y el centro de la rueda única. Vía entre centros de las huellas del par de ruedas más exterior; calcular altura/vía.</td>
+                                </tr>
+                                <tr>
+                                    <td>Masas y lastre</td>
+                                    <td>Balanza verificada: vehículo completo sin piloto ≤140 kg, incluido lastre. Piloto equipado más lastre ≥50 kg; comprobar fijación y precinto.</td>
+                                </tr>
+                                <tr>
+                                    <td>Antivuelco y arnés</td>
+                                    <td>Regla para holgura del casco; inspección de anclajes y arnés; ensayo A3 y evidencia estructural. Cumplir artículos 5 y A3.</td>
+                                </tr>
+                                <tr>
+                                    <td>Frenos y estabilidad</td>
+                                    <td>Aplicar A2 y A3; registrar pendiente, velocidad, distancia, repeticiones y ángulo. Aprobar todos los criterios, sin fugas ni daños.</td>
+                                </tr>
+                                <tr>
+                                    <td>Evacuación y visión</td>
+                                    <td>Cronómetro desde orden hasta piloto completamente fuera: ≤10 s por piloto. Verificar apertura interior/exterior y campo directo de A4. Probar visión posterior desde el puesto.</td>
+                                </tr>
+                                <tr>
+                                    <td>Motor y sistemas</td>
+                                    <td>Ficha e inspección de cuatro tiempos, inyección y aspiración natural. Probar acelerador, arranque sin tracción y ambos cortes según A4; revisar protecciones, electricidad y combustible.</td>
+                                </tr>
+                                <tr>
+                                    <td>Equipo y operación</td>
+                                    <td>Verificar etiquetas, ajuste y estado según A1; números de 100 mm con regla; extintor ABC ≥4,5 kg, mantenimiento vigente, remolque y asistencia a charla.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p><strong>Artículo C2a (Jueces externos y transparencia):</strong> La organización designará un jurado de al menos tres miembros, con mayoría de expertos externos a ESPOCH y experiencia acreditada en ingeniería automotriz, seguridad vehicular, metrología o competencias técnicas. Sus nombres, institución y función se comunicarán a los equipos al menos 15 días antes del evento. Se designarán suplentes para reemplazar a quienes deban abstenerse. Cada juez declarará sus conflictos de interés. No evaluará vehículos, resultados o reclamaciones de equipos con los que tenga relación de tutoría, participación, patrocinio, interés económico o vínculo familiar. Las reclamaciones serán resueltas por miembros sin conflicto de interés que no hayan intervenido en la decisión cuestionada; se recurrirá a suplentes cuando corresponda. Se aplicarán las mismas fichas, procedimientos e instrumentos oficiales a todos. Un representante del equipo podrá presenciar su inspección y medición. El juez firmará cada registro y entregará copia al equipo. Los resultados se publicarán primero como provisionales, con consumos, tiempos, rendimientos y motivos de invalidez. Las reclamaciones y descalificaciones se resolverán mediante acta motivada; las decisiones colegiadas se adoptarán por mayoría. La clasificación definitiva contará con la firma de al menos dos jueces, uno de ellos externo.</p>
+
+                    <p><strong>Artículo C3 (Prueba del radio de giro):</strong> Referencia: el radio se mide desde el centro del giro hasta el centro de la huella del neumático de la rueda que describe la trayectoria más exterior. No se mide hasta el centro del vehículo ni se confunde con el diámetro: 8 m de radio equivalen a 16 m de diámetro. La carrocería puede barrer un espacio mayor, que se mantendrá despejado.</p>
+                    <p>1. Preparar una superficie plana, seca y cerrada al público. Usar cinta métrica, cordel y tiza o conos; señalar un centro O y dos radios perpendiculares. Medir 8,00 m desde O y trazar un arco de 90°. Los conos se ubicarán fuera de la trayectoria para no reducir ni ampliar el límite.</p>
+                    <p>2. Presentar el vehículo completo, con piloto, lastre y presión de neumáticos de competencia. Mantener esa configuración durante la prueba. Comprobar antes la dirección y la separación de ruedas y carrocería.</p>
+                    <p>3. El piloto entrará alineado con el inicio del arco y efectuará un giro continuo de 90°, a paso de persona y como máximo a 5 km/h. La rueda más exterior deberá seguir el arco marcado o una trayectoria de menor radio, sin cruzar el límite de 8,00 m hacia afuera. No se exige circular a máxima dirección si puede seguir el arco con menor ángulo.</p>
+                    <p>4. El juez observará el centro de la huella de la rueda exterior respecto del arco, especialmente en inicio, mitad y final. Si la huella no es visible, usará una marca de referencia previamente alineada con su centro. No se aceptará una estimación desde la carrocería.</p>
+                    <p>5. Repetir hacia el otro lado, usando la misma plantilla o una equivalente. Aprobar un recorrido continuo de 90° a izquierda y otro a derecha, sin reversa, reposicionamiento, elevación de ruedas, contacto de neumáticos con estructura ni pérdida de control.</p>
+                    <p>6. Registrar fecha, piloto, presión de neumáticos, lastre, radio de plantilla, resultado por sentido y observaciones; adjuntar fotografía o video. Si no cumple, corregir y repetir. La prueba verifica capacidad de giro a radio no mayor de 8 m; no determina el radio mínimo exacto del vehículo.</p>
+
+                    <p><strong>Artículo C4 (Registro y habilitación):</strong> La organización entregará a cada equipo una ficha con todos los controles de C2 y los ensayos de los anexos 1 y 2. El juez anotará valores, unidades, identificación del instrumento y observaciones. La falta de evidencia de un componente crítico queda como No cumple hasta ser resuelta. La habilitación requiere todos los controles obligatorios en Cumple, firma del responsable técnico y constancia del capitán. La firma del capitán acredita recepción, no renuncia a reclamar.</p>
+                    
+                    <div class="quote-box">
+                        Equipo e institución: __________________________________________________<br>
+                        Vehículo: __________  Piloto: __________________  Fecha: _________________<br>
+                        Giro izquierda: Cumple / No cumple     Giro derecha: Cumple / No cumple<br>
+                        Observación y corrección requerida: _____________________________________<br>
+                        Resultado general: Habilitado / Requiere corrección<br>
+                        Juez responsable: __________________  Capitán: _________________________
+                    </div>
+
+                    <p><strong>Artículo C5 (Evaluación deportiva):</strong> La inspección habilita; no otorga puntos. En cada intento se registra distancia, tiempo, combustible, rendimiento y validez según los artículos 11 a 14 y el anexo 2. Gana el mayor km/L del mejor intento válido. No se suman resultados de inspección ni reconocimientos de diseño a esa clasificación. Se conserva el derecho de reclamación por 30 minutos desde la publicación provisional.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- =========================================================
+         CHATBOX INTERACTIVO
+         ========================================================= -->
+    <button class="chatbox-launcher" id="chatLauncher" aria-label="Abrir asistente virtual">
+        <span class="status-indicator"></span>
+        <i class="fa-solid fa-robot"></i>
+        <span>Asistente ECO 2027</span>
+    </button>
+
+    <aside class="chatbox-panel" id="chatPanel" aria-hidden="true">
+        <div class="chatbox-header">
+            <div class="chatbox-header-info">
+                <div class="chatbox-avatar">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <div>
+                    <h4>Asistente ECO Challenger</h4>
+                    <span>En línea</span>
+                </div>
+            </div>
+            <button class="chatbox-close" id="chatClose" aria-label="Cerrar chat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="chatbox-messages" id="chatMessages">
+            <div class="chat-msg bot">
+                ¡Hola! Soy el asistente oficial de <strong>ECO CHALLENGER ECUADOR 2027</strong>. Te brindaré toda la información que posea sobre la competencia.<br><br>¿Qué deseas consultar?
+            </div>
+        </div>
+
+        <div class="chatbox-suggestions" id="chatSuggestions">
+            <button type="button" class="suggestion-chip" data-q="¿Cuáles son las dimensiones y masa máxima del vehículo?">Dimensiones y peso</button>
+            <button type="button" class="suggestion-chip" data-q="¿Qué características debe tener el motor?">Motor permitido</button>
+            <button type="button" class="suggestion-chip" data-q="¿Cómo se mide el consumo de combustible?">Medición de consumo</button>
+            <button type="button" class="suggestion-chip" data-q="¿Qué equipo de seguridad y casco exige el reglamento?">Equipo del piloto</button>
+        </div>
+
+        <form class="chatbox-input-area" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Escribe tu pregunta aquí..." autocomplete="off" required>
+            <button type="submit" aria-label="Enviar pregunta"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </aside>
+
+    <!-- Pie de Página -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p style="color: #FFFFFF; font-weight: 600;">&copy; 2027 ECO CHALLENGER ECUADOR • Riobamba, Ecuador.</p>
+                <p>Coordinación Institucional: Escuela Superior Politécnica de Chimborazo (ESPOCH)</p>
+            </div>
+            <div class="footer-badge">
+                1.ª Competencia Nacional de Eficiencia Vehicular
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para resaltar sección activa en menú lateral y motor del Chatbox -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Navegación activa al hacer scroll
+            const sections = document.querySelectorAll("#introduccion, .article-block");
+            const navLinks = document.querySelectorAll(".sidebar ul li a");
+
+            window.addEventListener("scroll", () => {
+                let current = "";
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (window.pageYOffset >= sectionTop - 160) {
+                        current = section.getAttribute("id");
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove("active-link");
+                    if (link.getAttribute("href") === `#${current}`) {
+                        link.classList.add("active-link");
+                    }
+                });
+            });
+
+            // 2. Motor de Conocimiento del Chatbox
+            const chatLauncher = document.getElementById("chatLauncher");
+            const chatPanel = document.getElementById("chatPanel");
+            const chatClose = document.getElementById("chatClose");
+            const chatForm = document.getElementById("chatForm");
+            const chatInput = document.getElementById("chatInput");
+            const chatMessages = document.getElementById("chatMessages");
+            const suggestionsBox = document.getElementById("chatSuggestions");
+
+            chatLauncher.addEventListener("click", () => {
+                chatPanel.classList.toggle("open");
+                chatPanel.setAttribute("aria-hidden", !chatPanel.classList.contains("open"));
+                if (chatPanel.classList.contains("open")) {
+                    chatInput.focus();
+                }
+            });
+
+            chatClose.addEventListener("click", () => {
+                chatPanel.classList.remove("open");
+                chatPanel.setAttribute("aria-hidden", "true");
+            });
+
+            const knowledgeBase = [];
+
+            function normalizeText(str) {
+                return str
+                    .toLowerCase()
+                    .normalize("NFD")
+                    .replace(/[\u0300-\u036f]/g, "")
+                    .replace(/[^a-z0-9\s]/g, " ")
+                    .replace(/\s+/g, " ")
+                    .trim();
+            }
+
+            const stopWords = new Set([
+                "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "a",
+                "en", "con", "por", "para", "sin", "sobre", "entre", "que", "cual", "cuales",
+                "como", "donde", "cuando", "quien", "quienes", "es", "son", "ser", "esta", "estan",
+                "se", "su", "sus", "me", "mi", "mis", "lo", "le", "les", "y", "o", "u", "pero",
+                "mas", "muy", "ya", "hay", "tiene", "tienen", "puede", "pueden", "quiero", "saber",
+                "debe", "deben", "tener"
+            ]);
+
+            function extractKeywords(text) {
+                return normalizeText(text)
+                    .split(" ")
+                    .filter(w => w.length > 2 && !stopWords.has(w));
+            }
+
+            function indexDocumentContent(doc, defaultTitle) {
+                const blocks = doc.querySelectorAll(".article-block, section, .card-section, .hero-card, .countdown-banner, .video-caption-box, .contact-section, article, .rule-card, .timeline-item");
+                blocks.forEach(block => {
+                    const headingEl = block.querySelector("h2, h3, h4");
+                    const title = headingEl ? headingEl.innerText.trim() : defaultTitle;
+                    const paragraphs = Array.from(block.querySelectorAll("p, li, tbody tr"))
+                        .map(el => el.innerText.replace(/\s+/g, " ").trim())
+                        .filter(t => t.length > 10);
+
+                    if (paragraphs.length > 0) {
+                        const combinedText = paragraphs.slice(0, 6).join(" ");
+                        knowledgeBase.push({
+                            title: title,
+                            text: combinedText,
+                            searchIndex: normalizeText(title + " " + combinedText)
+                        });
+                    }
+                });
+            }
+
+            // Indexar todos los artículos y anexos de esta página
+            indexDocumentContent(document, "Reglamento");
+
+            // Respaldo de datos generales y trayectoria
+            const fallbackDocs = [
+                {
+                    title: "Fecha, Sede y Edición del Evento",
+                    text: "ECO CHALLENGER ECUADOR 2027 celebrará su 1.ª Edición Inaugural en diciembre de 2027 en el Campus ESPOCH, Riobamba - Ecuador."
+                },
+                {
+                    title: "Trayectoria en Copa Karting Automotriz Interuniversidades",
+                    text: "El equipo organizador de la ESPOCH ha desarrollado múltiples ediciones de la Copa Karting Automotriz Interuniversidades (incluyendo la V edición en diciembre de 2019, la VI edición en mayo de 2022 con 60 pilotos de 10 instituciones, y ediciones posteriores hasta la X edición en 2026)."
+                },
+                {
+                    title: "Experiencia en Deporte Motor e Ingeniería Aplicada",
+                    text: "La coordinación del evento cuenta con amplia experiencia organizativa y técnica en rallys, trepadas de montaña, telemetría, simulación aerodinámica y optimización de trenes motrices."
+                }
+            ];
+
+            fallbackDocs.forEach(item => {
+                knowledgeBase.push({
+                    ...item,
+                    searchIndex: normalizeText(item.title + " " + item.text)
+                });
+            });
+
+            // Cargar silenciosamente información de los otros archivos del sitio
+            ["Página_principal.html", "Saber_más.html"].forEach(url => {
+                fetch(url)
+                    .then(res => {
+                        if (!res.ok) throw new Error("No disponible");
+                        return res.text();
+                    })
+                    .then(html => {
+                        const parser = new DOMParser();
+                        const extDoc = parser.parseFromString(html, "text/html");
+                        indexDocumentContent(extDoc, "Información General");
+                    })
+                    .catch(() => {});
+            });
+
+            function findBestAnswer(query) {
+                const normQuery = normalizeText(query);
+                const keywords = extractKeywords(query);
+
+                if (normQuery.includes("contacto") || normQuery.includes("correo") || normQuery.includes("telefono") || normQuery.includes("coordinador") || normQuery.includes("paul") || normQuery.includes("javier") || normQuery.includes("inscri")) {
+                    return {
+                        found: true,
+                        answer: "Para inscripciones, expresión de interés o consultas técnicas puedes comunicarte con la coordinación oficial del evento:<br>• <strong>Paúl Montúfar</strong> (Coordinador General): <a href='mailto:paul.montufar@espoch.edu.ec'>paul.montufar@espoch.edu.ec</a> | Tel: 0985540377<br>• <strong>Javier Solís</strong> (Coordinación Técnica): <a href='mailto:milton.solis@espoch.edu.ec'>milton.solis@espoch.edu.ec</a> | Tel: 0999271474"
+                    };
+                }
+
+                if (keywords.length === 0) {
+                    return { found: false };
+                }
+
+                let bestMatch = null;
+                let highestScore = 0;
+
+                knowledgeBase.forEach(entry => {
+                    let score = 0;
+                    const normTitle = normalizeText(entry.title);
+
+                    keywords.forEach(kw => {
+                        if (normTitle.includes(kw)) score += 3.5;
+                        if (entry.searchIndex.includes(kw)) score += 1.5;
+                    });
+
+                    if (entry.searchIndex.includes(normQuery)) {
+                        score += 5;
+                    }
+
+                    if (score > highestScore) {
+                        highestScore = score;
+                        bestMatch = entry;
+                    }
+                });
+
+                if (bestMatch && highestScore >= 2.5) {
+                    return {
+                        found: true,
+                        answer: `<strong>${bestMatch.title}:</strong><br>${bestMatch.text}`
+                    };
+                }
+
+                return { found: false };
+            }
+
+            function appendMessage(htmlContent, sender = "bot") {
+                const msgDiv = document.createElement("div");
+                msgDiv.className = `chat-msg ${sender}`;
+                msgDiv.innerHTML = htmlContent;
+                chatMessages.appendChild(msgDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function handleUserQuestion(questionText) {
+                const trimmed = questionText.trim();
+                if (!trimmed) return;
+
+                appendMessage(trimmed, "user");
+
+                setTimeout(() => {
+                    const result = findBestAnswer(trimmed);
+
+                    if (result.found) {
+                        appendMessage(result.answer, "bot");
+                    } else {
+                        const fallbackHTML = `
+                            Por el momento no dispongo de información específica sobre esa consulta.
+                            <div class="chat-contact-box">
+                                Te recomendamos ponerte en contacto directo con la coordinación del evento para recibir atención personalizada:<br><br>
+                                <strong>• Paúl Montúfar</strong> (Coord. General)<br>
+                                <a href="mailto:paul.montufar@espoch.edu.ec">paul.montufar@espoch.edu.ec</a> • 0985540377<br><br>
+                                <strong>• Javier Solís</strong> (Coord. Técnica)<br>
+                                <a href="mailto:milton.solis@espoch.edu.ec">milton.solis@espoch.edu.ec</a> • 0999271474
+                            </div>
+                        `;
+                        appendMessage(fallbackHTML, "bot");
+                    }
+                }, 260);
+            }
+
+            chatForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const q = chatInput.value;
+                chatInput.value = "";
+                handleUserQuestion(q);
+            });
+
+            suggestionsBox.addEventListener("click", (e) => {
+                if (e.target.classList.contains("suggestion-chip")) {
+                    const q = e.target.getAttribute("data-q");
+                    handleUserQuestion(q);
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
